@@ -126,6 +126,14 @@
       background: #a66c3a;
     }
 
+    .icon.instagram {
+      background: #a66c3a;
+    }
+
+    .icon.facebook {
+      background: var(--teal);
+    }
+
     .link-copy {
       min-width: 0;
       flex: 1;
@@ -153,40 +161,8 @@
       padding-left: 4px;
     }
 
-    /* Social Media Icons */
-
-    .social-links {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      gap: 18px;
-      margin-top: 24px;
-    }
-
-    .social-links a {
-      width: 43px;
-      height: 43px;
-      display: grid;
-      place-items: center;
-      border-radius: 13px;
-      background: var(--teal);
-      color: #fff;
-      text-decoration: none;
-      transition: transform .18s ease, background .18s ease;
-    }
-
-    .social-links a:hover {
-      transform: translateY(-3px);
-      background: var(--gold);
-    }
-
-    .social-links svg {
-      width: 23px;
-      height: 23px;
-    }
-
     footer {
-      margin-top: 25px;
+      margin-top: 30px;
       padding-top: 24px;
       border-top: 1px solid var(--line);
       text-align: center;
@@ -295,6 +271,43 @@
         <span class="arrow" aria-hidden="true">→</span>
       </a>
 
+      <!-- Instagram -->
+      <a class="link-card"
+         href="https://www.instagram.com/dr.gouthami_orthodontics/"
+         target="_blank" rel="noopener noreferrer">
+        <span class="icon instagram" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="23" height="23">
+            <rect x="3" y="3" width="18" height="18" rx="5"
+                  fill="none" stroke="currentColor" stroke-width="2"/>
+            <circle cx="12" cy="12" r="4"
+                    fill="none" stroke="currentColor" stroke-width="2"/>
+            <circle cx="18" cy="6" r="1.2" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="link-copy">
+          <strong>Instagram</strong>
+          <small>@dr.gouthami_orthodontics</small>
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+
+      <!-- Facebook -->
+      <a class="link-card"
+         href="https://www.facebook.com/people/DrGouthami-Orthodontics/61577536187588/"
+         target="_blank" rel="noopener noreferrer">
+        <span class="icon facebook" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="23" height="23">
+            <path fill="currentColor"
+                  d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.4-.1-2.6-.1-2.6 0-4.3 1.6-4.3 4.4V10H7v3h2.9v8h3.6z"/>
+          </svg>
+        </span>
+        <span class="link-copy">
+          <strong>Facebook</strong>
+          <small>DrGouthami Orthodontics</small>
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+
       <!-- Clinic Address -->
       <a class="link-card"
          href="https://maps.app.goo.gl/L75chyVBKFGHuWWF9?g_st=awb"
@@ -312,40 +325,6 @@
       </a>
 
     </section>
-
-    <!-- Social Media Icons -->
-    <div class="social-links">
-
-      <!-- Instagram -->
-      <a href="https://www.instagram.com/dr.gouthami_orthodontics/"
-         target="_blank"
-         rel="noopener noreferrer"
-         aria-label="Instagram">
-
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <rect x="3" y="3" width="18" height="18" rx="5"
-                fill="none" stroke="currentColor" stroke-width="2"/>
-          <circle cx="12" cy="12" r="4"
-                  fill="none" stroke="currentColor" stroke-width="2"/>
-          <circle cx="18" cy="6" r="1.2" fill="currentColor"/>
-        </svg>
-
-      </a>
-
-      <!-- Facebook -->
-      <a href="https://www.facebook.com/people/DrGouthami-Orthodontics/61577536187588/"
-         target="_blank"
-         rel="noopener noreferrer"
-         aria-label="Facebook">
-
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path fill="currentColor"
-                d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.4-.1-2.6-.1-2.6 0-4.3 1.6-4.3 4.4V10H7v3h2.9v8h3.6z"/>
-        </svg>
-
-      </a>
-
-    </div>
 
     <!-- Footer -->
     <footer>
